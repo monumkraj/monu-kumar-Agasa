@@ -1,0 +1,119 @@
+
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background-image: url("https://www.agasaresidences.com/_next/static/media/home3.152edb63.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  overflow: hidden;
+}
+@media screen and (max-width: 1024px) {
+  body, html {
+    background-image: url("https://www.agasaresidences.com/_next/static/media/home3.152edb63.png");
+    height: 100vh;
+    width: 100vw;
+
+  }
+  .form-section{
+     margin-left: 4rem;
+     margin-top: 6rem !important;
+     
+  }
+  .play-btn button
+{
+    margin-top: -15rem;
+}
+.anim-text h1 ,p{
+   margin-left: 10px;
+    margin-top: -12rem;
+
+}
+.carousel-wrapper{
+  position: relative;
+}
+.second-box ,.first-box{
+  position: absolute !important;
+  margin-left: -10rem;
+  width: 250px !important;
+  height: 250px;
+}
+.col-lg-3{
+  width: 50% !important;
+}
+
+}
+  
+
+@media screen and (max-width: 768px) {
+   .form-section{
+    position: relative;
+     justify-content: start !important;
+     margin-left: 1rem !important;
+     
+  }
+.play-btn button
+{
+    margin-top: -20rem;
+}
+.anim-text h1,p {
+   margin-left: 70px;
+    margin-top: -14rem;
+
+}
+.anim-text p {
+    font-size: 15px !important;
+}
+.anim-text h1{
+font-size: 25px !important;
+} 
+.col-lg-3 button{
+ width: 130px !important;
+ margin-left:100px !important;
+}
+}
+@media screen and (max-width: 425px) {
+    body, html {
+        background-image: url("https://www.agasaresidences.com/_next/static/media/home3.152edb63.png");
+        height: 100%;
+        width: 100%;
+    
+    }
+    .form-section{
+    display: flex ;
+    width: 100% !important;
+    justify-content: center !important;
+    margin-top: -9em !important;
+    margin-left: 5rem !important;
+    } 
+
+  .second-box ,.first-box{
+  position: absolute !important;
+  margin-left: -10rem;
+  width: 250px !important;
+  bottom: 7rem;
+  height: 150px !important;
+
+}
+.new-box-form{
+  width: fit-content !important;
+  margin-left: -5rem !important;
+}
+.col-lg-3 button {
+  width: 240px !important;
+  white-space: nowrap !important;
+  /* overflow: hidden; */
+  text-overflow: ellipsis;       
+}
+}
+@media screen and (max-width: 375px) {
+    .second-box ,.first-box{
+  position: absolute !important;
+  margin-left: -10rem;
+  width: 250px !important;
+  bottom: 8rem;
+  height: 150px !important;
+
+}
+}

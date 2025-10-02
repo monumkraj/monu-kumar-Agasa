@@ -1,0 +1,259 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background-image: url("https://www.agasaresidences.com/_next/static/media/home3.152edb63.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  overflow: hidden;
+}
+.carousel-wrapper {
+  position: relative;
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+  height: 100vh;
+  padding-right: 20px;
+  align-items: center;
+  position: relative;
+
+}
+.app-container {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Herofile animation */
+.anim-image {
+  position: absolute;
+  z-index: 1; 
+}
+.form-overlay {
+  z-index: 10; 
+  width: 100%; 
+}
+.button-container {
+ position: absolute;
+  bottom: 20px;
+  left: 50%;
+  top: 3%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+  width: auto;
+  z-index: 15;
+}
+.btn-new{
+  height: 100vh;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20em;
+
+
+} 
+ .nav-btn-first {
+   background: rgba(233, 232, 232, 0.15);
+  backdrop-filter: blur(10px);
+  border: 1px solid #fff;
+  color: #fff;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  font-size: 24px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.carousel-box {
+  width: 300px;
+  height: 300px;
+  overflow: hidden;
+  border-radius: 10px;
+  border: 2px solid #ccc;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  z-index: 5;
+}
+
+.carousel-box img {
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  object-fit: cover;
+}
+
+.anim-image {
+  position: fixed;  
+  top: 0;
+  left: 0;
+  object-fit: cover;
+  z-index: 1;    
+  pointer-events: none;
+  border-radius: 10px;
+  opacity: 0;     
+}
+/* App.css */
+.form-section {
+  margin-top: 20rem;
+  /* margin-left: 30px; */
+  background-image: url('/your-background.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  width: 100%;
+  padding: 40px 0;
+}
+.input-group-text {
+  background-color: transparent;
+  border: none;
+  color: white;
+}
+
+.input-with-icon {
+  position: relative;
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+}
+
+.input-icon {
+  position: absolute;
+  top: 50%;
+  left: 10px;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: #533e38;
+  font-size: 18px;
+}
+.form-control input {
+color: #080808;
+}
+.input-with-icon input.form-control,
+.input-with-icon select.form-select {
+  padding-left: 2.5rem;
+  border-radius: unset;
+  background: rgba(217, 216, 216, 0.61);
+  border: 2px solid white;
+  color: #080808;
+}
+
+.form-control::placeholder {
+  color: #ddd;
+}
+
+.recaptcha-placeholder {
+  font-size: 14px;
+}
+
+.btn-custom {
+  background-color: #6c4f47;
+  color: #fff;
+  border-radius: 20px;
+}
+
+.btn-custom:hover {
+  background-color: #533e38;
+}
+
+.input-box {
+  margin-top: 15rem;
+  margin-left: 5rem;
+}
+/* 3333333333 */
+.anim-wrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.anim-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  z-index: 1;
+}
+
+.anim-text {
+  position: absolute;
+  color: white;
+  z-index: 20;
+  opacity: 0;
+  margin-top: 10rem;
+  margin-left: -100px;
+  
+  text-align: left; 
+}
+
+
+.anim-text h1 {
+  font-size: 3rem;
+  font-weight: 700;
+
+}
+
+.anim-text p {
+  font-size: 1.5rem;
+  margin-top: 10px;
+}
+.play-btn button {
+  background: #fff;
+  backdrop-filter: blur(10px);
+  border: 1px solid #fff;
+  color: #fff;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  font-size: 24px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s ease;
+
+}
+.ckground-container {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+.btn-new-container{
+  position: relative;
+  height: 300px;
+  width: 300px;
+}
+.btn-one{
+  position: absolute;
+  height: 80px;
+  width: 80px;
+  z-index: 10;
+}
+span{
+  top: 0;
+  left: 0;
+}
+.btn-set{
+margin-top: -15rem;
+margin-left: 10rem;
+}
+.ripple{
+  border: 3px solid #fff;
+  animation: ripple 1.5s infinite;
+}
+.input-with-icon .input-icon{
+width: 25px;
+height: 25px;
+background-color: #ccc;
+border-radius: 50%;
+border: 2px solid #fff;
+}
